@@ -1,0 +1,74 @@
+[
+ {
+  "id": 0,
+  "name": "Classic Court White",
+  "price": 59.99,
+  "category": "Men"
+ },
+ {
+  "id": 1,
+  "name": "Stealth Runner",
+  "price": 49.99,
+  "category": "Men"
+ },
+ {
+  "id": 2,
+  "name": "Sand Walker",
+  "price": 54.99,
+  "category": "Men"
+ },
+ {
+  "id": 3,
+  "name": "Night Trainer",
+  "price": 44.99,
+  "category": "Men"
+ },
+ {
+  "id": 4,
+  "name": "Blush Flex",
+  "price": 64.99,
+  "category": "Women"
+ },
+ {
+  "id": 5,
+  "name": "Rose Lite",
+  "price": 58.99,
+  "category": "Women"
+ },
+ {
+  "id": 6,
+  "name": "Mini Strap",
+  "price": 39.99,
+  "category": "Kids"
+ },
+ {
+  "id": 7,
+  "name": "Junior Jet",
+  "price": 36.99,
+  "category": "Kids"
+ },
+ {
+  "id": 8,
+  "name": "Oxford Classic",
+  "price": 89.99,
+  "category": "Formal"
+ },
+ {
+  "id": 9,
+  "name": "Derby Pro",
+  "price": 84.99,
+  "category": "Formal"
+ },
+ {
+  "id": 10,
+  "name": "Olive Trail",
+  "price": 69.99,
+  "category": "Men"
+ },
+ {
+  "id": 11,
+  "name": "Cloud Slip",
+  "price": 52.99,
+  "category": "Women"
+ }
+]
